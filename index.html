@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asha Foundation – Igniting Change</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <div class="container nav-inner">
+    <a class="logo" onclick="showPage('home')">
+      <div class="logo-icon"><i class="fas fa-seedling"></i></div>
+      <div class="logo-text">Asha <span>Foundation</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a onclick="showPage('home')" data-page="home">Home</a></li>
+      <li><a onclick="showPage('about')" data-page="about">About Us</a></li>
+      <li><a onclick="showPage('programs')" data-page="programs">Programs</a></li>
+      <li><a onclick="showPage('gallery')" data-page="gallery">Gallery</a></li>
+      <li><a onclick="showPage('volunteer')" data-page="volunteer">Volunteer</a></li>
+      <li><a onclick="showPage('contact')" data-page="contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <button class="btn btn-secondary btn-sm" onclick="openAuth('login')"><i class="fas fa-user"></i> Login</button>
+      <button class="btn btn-gold btn-sm" onclick="showPage('donate')"><i class="fas fa-heart"></i> Donate</button>
+    </div>
+    <div class="hamburger" onclick="toggleMobile()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <button class="close-btn" onclick="toggleMobile()"><i class="fas fa-times"></i></button>
+  <a onclick="showPage('home');toggleMobile()">Home</a>
+  <a onclick="showPage('about');toggleMobile()">About</a>
+  <a onclick="showPage('programs');toggleMobile()">Programs</a>
+  <a onclick="showPage('gallery');toggleMobile()">Gallery</a>
+  <a onclick="showPage('volunteer');toggleMobile()">Volunteer</a>
+  <a onclick="showPage('contact');toggleMobile()">Contact</a>
+  <button class="btn btn-gold" onclick="showPage('donate');toggleMobile()"><i class="fas fa-heart"></i> Donate Now</button>
+</div>
+
+<!-- ════════════ HOME PAGE ════════════ -->
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container" style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;">
+      <div class="hero-content fade-in">
+        <div class="hero-badge"><i class="fas fa-award"></i> ISO 9001:2015 Certified NGO</div>
+        <h1>Turning <em>Hope</em> Into Lasting Change</h1>
+        <p>Asha Foundation has been transforming lives across rural India since 2004 — through education, healthcare, women empowerment, and sustainable community development.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-gold pulse" onclick="showPage('donate')"><i class="fas fa-heart"></i> Donate Now</button>
+          <button class="btn" style="background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3);" onclick="showPage('about')"><i class="fas fa-play-circle"></i> Our Story</button>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="num">24K+</div><div class="lbl">Lives Impacted</div></div>
+          <div class="hero-stat"><div class="num">18</div><div class="lbl">Years Active</div></div>
+          <div class="hero-stat"><div class="num">120+</div><div class="lbl">Villages</div></div>
+          <div class="hero-stat"><div class="num">94%</div><div class="lbl">Fund Utilization</div></div>
+        </div>
+      </div>
+      <div class="hero-visual fade-in" style="transition-delay:.2s">
+        <div class="hero-img-grid">
+          <div class="img-card">🌱</div>
+          <div class="img-card">📚</div>
+          <div class="img-card">💊</div>
+          <div class="img-card">👩‍🌾</div>
+        </div>
+        <div class="float-badge">
+          <div class="icon"><i class="fas fa-users"></i></div>
+          <div class="text"><div class="num">1,240+</div><div class="sub">Active Volunteers</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section class="mission">
+    <div class="container">
+      <div class="mission-grid">
+        <div class="fade-in">
+          <div class="section-label">Our Mission</div>
+          <h2 class="section-title">We Believe Every Life Deserves Dignity</h2>
+          <p class="section-sub" style="margin-bottom:32px;">From providing quality education to underprivileged children to empowering women with economic independence, our holistic approach addresses root causes of poverty.</p>
+          <button class="btn btn-primary" onclick="showPage('about')">Learn More About Us <i class="fas fa-arrow-right"></i></button>
+        </div>
+        <div class="mission-blocks fade-in" style="transition-delay:.2s">
+          <div class="mission-block"><div class="icon">📚</div><h4>Education</h4><p>Quality learning for every child, regardless of background.</p></div>
+          <div class="mission-block" style="border-color:var(--gold)"><div class="icon">🏥</div><h4>Healthcare</h4><p>Free medical camps and preventive health programs.</p></div>
+          <div class="mission-block" style="border-color:#8b5cf6"><div class="icon">👩</div><h4>Women</h4><p>Skill training and microfinance for women entrepreneurs.</p></div>
+          <div class="mission-block" style="border-color:#06b6d4"><div class="icon">🌿</div><h4>Environment</h4><p>Tree plantation and sustainable farming initiatives.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT -->
+  <section class="impact">
+    <div class="container text-center">
+      <div class="section-label">Our Impact</div>
+      <h2 class="section-title" style="color:#fff;">Numbers That Tell Our Story</h2>
+      <p class="section-sub" style="color:rgba(255,255,255,.7);margin:0 auto;">Every number represents a life touched, a dream fulfilled, a family uplifted.</p>
+      <div class="impact-grid">
+        <div class="impact-card fade-in"><div class="ico">📚</div><div class="num">8,400</div><div class="lbl">Children Educated</div></div>
+        <div class="impact-card fade-in" style="transition-delay:.1s"><div class="ico">🏥</div><div class="num">15,200</div><div class="lbl">Medical Consultations</div></div>
+        <div class="impact-card fade-in" style="transition-delay:.2s"><div class="ico">👩</div><div class="num">3,600</div><div class="lbl">Women Empowered</div></div>
+        <div class="impact-card fade-in" style="transition-delay:.3s"><div class="ico">🌳</div><div class="num">50,000</div><div class="lbl">Trees Planted</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROGRAMS -->
+  <section>
+    <div class="container">
+      <div class="text-center fade-in" style="margin-bottom:48px">
+        <div class="section-label">What We Do</div>
+        <h2 class="section-title">Our Featured Programs</h2>
+        <p class="section-sub">Integrated programs designed for maximum, lasting community impact.</p>
+      </div>
+      <div class="grid-3">
+        <div class="program-card fade-in">
+          <div class="prog-thumb" style="background:linear-gradient(135deg,#dbeafe,#93c5fd)">📚</div>
+          <div class="prog-body">
+            <span class="tag">Education</span>
+            <h3>Shiksha Daan</h3>
+            <p>Scholarship program providing free education, books, and stationery to 2,400+ children in 80 villages.</p>
+            <div class="prog-stats"><span><strong>2,400+</strong> Beneficiaries</span><span><strong>80</strong> Villages</span></div>
+          </div>
+        </div>
+        <div class="program-card fade-in" style="transition-delay:.1s">
+          <div class="prog-thumb" style="background:linear-gradient(135deg,#dcfce7,#86efac)">💊</div>
+          <div class="prog-body">
+            <span class="tag" style="background:rgba(22,163,74,.1);color:#16a34a">Healthcare</span>
+            <h3>Arogya Seva</h3>
+            <p>Mobile health units bringing quality primary healthcare to remote communities monthly.</p>
+            <div class="prog-stats"><span><strong>15,200</strong> Patients</span><span><strong>36</strong> Camps/yr</span></div>
+          </div>
+        </div>
+        <div class="program-card fade-in" style="transition-delay:.2s">
+          <div class="prog-thumb" style="background:linear-gradient(135deg,#fce7f3,#f9a8d4)">👩</div>
+          <div class="prog-body">
+            <span class="tag" style="background:rgba(236,72,153,.1);color:#ec4899">Women</span>
+            <h3>Naari Shakti</h3>
+            <p>Skill training in tailoring, handicrafts, and digital literacy for economic independence.</p>
+            <div class="prog-stats"><span><strong>3,600</strong> Women</span><span><strong>₹2.4Cr</strong> Generated</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:36px">
+        <button class="btn btn-secondary" onclick="showPage('programs')">View All Programs <i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUCCESS STORIES -->
+  <section class="stories">
+    <div class="container">
+      <div class="text-center fade-in" style="margin-bottom:48px">
+        <div class="section-label">Success Stories</div>
+        <h2 class="section-title">Voices of Change</h2>
+        <p class="section-sub">Real stories from real people whose lives have been transformed.</p>
+      </div>
+      <div class="grid-3">
+        <div class="story-card card fade-in">
+          <div class="stars">★★★★★</div>
+          <div class="story-avatar">👧</div>
+          <p>"Asha Foundation's scholarship changed everything. I was about to drop out in Class 7. Today, I am in my final year of engineering."</p>
+          <div class="story-name">Priya Verma</div>
+          <div class="story-role">Engineering Student, Beneficiary 2016</div>
+        </div>
+        <div class="story-card card fade-in" style="transition-delay:.1s">
+          <div class="stars">★★★★★</div>
+          <div class="story-avatar">👩</div>
+          <p>"The Naari Shakti program taught me tailoring. Now I run my own boutique and support my two children without depending on anyone."</p>
+          <div class="story-name">Sunita Rajput</div>
+          <div class="story-role">Entrepreneur, Bhopal District</div>
+        </div>
+        <div class="story-card card fade-in" style="transition-delay:.2s">
+          <div class="stars">★★★★★</div>
+          <div class="story-avatar">👴</div>
+          <p>"The mobile health camp detected my diabetes early. The doctors at Arogya Seva gave me medicine and check-ups for free. I am healthy now."</p>
+          <div class="story-name">Ramnath Patel</div>
+          <div class="story-role">Farmer, Khandwa</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DONATION CTA -->
+  <section style="background:linear-gradient(135deg,#1a6b4a,#0f4a33);padding:80px 0">
+    <div class="container text-center">
+      <div class="section-label" style="color:var(--gold-light)">Make A Difference</div>
+      <h2 class="section-title" style="color:#fff;margin-bottom:16px">Your ₹500 Can Change a Life</h2>
+      <p style="color:rgba(255,255,255,.75);font-size:17px;margin-bottom:40px;max-width:540px;margin-left:auto;margin-right:auto">Every rupee you donate goes directly toward education, healthcare, and empowerment programs. 94% of funds reach beneficiaries.</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <button class="btn btn-gold" onclick="showPage('donate')" style="font-size:17px;padding:16px 36px"><i class="fas fa-heart"></i> Donate Now</button>
+        <button class="btn" style="background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3);" onclick="showPage('volunteer')"><i class="fas fa-hands-helping"></i> Volunteer</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT CTA -->
+  <section style="padding:60px 0">
+    <div class="container" style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center">
+      <div class="fade-in">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Have Questions? We're Here</h2>
+        <p class="section-sub">Whether you want to partner, volunteer, or simply know more about our work, we'd love to hear from you.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div style="display:flex;align-items:center;gap:16px;background:#fff;padding:20px 24px;border-radius:var(--radius);box-shadow:var(--shadow-sm)">
+          <div style="width:46px;height:46px;background:rgba(26,107,74,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--emerald);font-size:20px"><i class="fas fa-phone"></i></div>
+          <div><div style="font-weight:700">Call Us</div><div style="color:var(--mid-gray);font-size:14px">+91 98765 43210</div></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:16px;background:#fff;padding:20px 24px;border-radius:var(--radius);box-shadow:var(--shadow-sm)">
+          <div style="width:46px;height:46px;background:rgba(232,160,32,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:20px"><i class="fas fa-envelope"></i></div>
+          <div><div style="font-weight:700">Email Us</div><div style="color:var(--mid-gray);font-size:14px">info@ashafoundation.org</div></div>
+        </div>
+        <button class="btn btn-primary" onclick="showPage('contact')"><i class="fas fa-paper-plane"></i> Send a Message</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ════════════ ABOUT PAGE ════════════ -->
+<div id="page-about" class="page" style="padding-top:80px">
+  <div class="container" style="padding-top:48px">
+    <!-- Intro -->
+    <div class="grid-2" style="align-items:center;margin-bottom:80px;gap:60px">
+      <div class="fade-in">
+        <div class="section-label">About Us</div>
+        <h1 class="section-title">Two Decades of Purposeful Action</h1>
+        <p style="font-size:16px;color:var(--mid-gray);line-height:1.8;margin-bottom:24px">Founded in 2004 by Dr. Kavita Sharma, Asha Foundation began with a simple belief: that every person, regardless of birth, deserves a fair shot at life. What started as a small tutoring center in Khandwa has grown into a movement touching 120+ villages across Madhya Pradesh.</p>
+        <p style="font-size:16px;color:var(--mid-gray);line-height:1.8;margin-bottom:32px">We are registered under the Societies Registration Act, FCRA compliant, and recognized by the Government of India as an organization of national importance.</p>
+        <div style="display:flex;gap:24px;flex-wrap:wrap">
+          <div style="text-align:center"><div style="font-family:'Playfair Display',serif;font-size:36px;font-weight:900;color:var(--emerald)">2004</div><div style="font-size:13px;color:var(--mid-gray)">Founded</div></div>
+          <div style="text-align:center"><div style="font-family:'Playfair Display',serif;font-size:36px;font-weight:900;color:var(--gold)">120+</div><div style="font-size:13px;color:var(--mid-gray)">Villages</div></div>
+          <div style="text-align:center"><div style="font-family:'Playfair Display',serif;font-size:36px;font-weight:900;color:#8b5cf6">24K+</div><div style="font-size:13px;color:var(--mid-gray)">Beneficiaries</div></div>
+        </div>
+      </div>
+      <div style="background:linear-gradient(135deg,#dbeafe,#bbf7d0);border-radius:var(--radius-lg);height:360px;display:flex;align-items:center;justify-content:center;font-size:100px" class="fade-in">🌍</div>
+    </div>
+
+    <!-- Vision & Mission -->
+    <div style="background:var(--cream);border-radius:var(--radius-lg);padding:48px;margin-bottom:80px" class="fade-in">
+      <div class="grid-2" style="gap:48px">
+        <div>
+          <div style="width:48px;height:48px;background:var(--emerald);border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px;margin-bottom:16px"><i class="fas fa-eye"></i></div>
+          <h3 style="font-family:'Playfair Display',serif;font-size:24px;margin-bottom:12px">Our Vision</h3>
+          <p style="color:var(--mid-gray);line-height:1.8">A world where every child is educated, every woman is empowered, every person has access to healthcare, and every community lives in harmony with nature. We envision an India free from the cycle of poverty within our generation.</p>
+        </div>
+        <div>
+          <div style="width:48px;height:48px;background:var(--gold);border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px;margin-bottom:16px"><i class="fas fa-bullseye"></i></div>
+          <h3 style="font-family:'Playfair Display',serif;font-size:24px;margin-bottom:12px">Our Mission</h3>
+          <p style="color:var(--mid-gray);line-height:1.8">To implement sustainable, community-driven programs in education, healthcare, women empowerment, environmental conservation, and child welfare — creating systemic change from the grassroots level through compassion, integrity, and innovation.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Team -->
+    <div style="margin-bottom:80px">
+      <div class="text-center fade-in" style="margin-bottom:48px">
+        <div class="section-label">Our People</div>
+        <h2 class="section-title">Meet the Team</h2>
+      </div>
+      <div class="grid-4">
+        <div class="team-card fade-in">
+          <div class="team-avatar">👩</div>
+          <h4>Dr. Kavita Sharma</h4>
+          <div class="role">Founder & President</div>
+          <div class="team-social"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div>
+        </div>
+        <div class="team-card fade-in" style="transition-delay:.1s">
+          <div class="team-avatar">👨</div>
+          <h4>Rajesh Kumar</h4>
+          <div class="role">Executive Director</div>
+          <div class="team-social"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div>
+        </div>
+        <div class="team-card fade-in" style="transition-delay:.2s">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#8b5cf6,#a78bfa)">👩</div>
+          <h4>Ananya Mishra</h4>
+          <div class="role">Programs Head</div>
+          <div class="team-social"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div>
+        </div>
+        <div class="team-card fade-in" style="transition-delay:.3s">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#e8a020,#f5c055)">👨</div>
+          <h4>Suresh Patel</h4>
+          <div class="role">Finance Director</div>
+          <div class="team-social"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="fade-in" style="margin-bottom:80px">
+      <div class="text-center" style="margin-bottom:48px">
+        <div class="section-label">Our Journey</div>
+        <h2 class="section-title">Milestones That Define Us</h2>
+      </div>
+      <div class="grid-2" style="gap:60px">
+        <div class="timeline">
+          <div class="tl-item"><div class="tl-year">2004</div><h4>Foundation Established</h4><p>Started with a small tutoring center for 40 children in Khandwa.</p></div>
+          <div class="tl-item"><div class="tl-year">2007</div><h4>First Mobile Health Unit</h4><p>Launched Arogya Seva reaching 12 villages with free medical camps.</p></div>
+          <div class="tl-item"><div class="tl-year">2010</div><h4>Naari Shakti Launch</h4><p>Began women's skill training with 200 participants in the first batch.</p></div>
+          <div class="tl-item"><div class="tl-year">2013</div><h4>FCRA Registration</h4><p>Obtained FCRA certification, enabling international partnerships.</p></div>
+        </div>
+        <div class="timeline">
+          <div class="tl-item"><div class="tl-year">2016</div><h4>10,000 Beneficiaries</h4><p>Crossed the milestone of impacting 10,000 lives across 60 villages.</p></div>
+          <div class="tl-item"><div class="tl-year">2018</div><h4>Environment Wing</h4><p>Launched tree plantation and organic farming initiatives.</p></div>
+          <div class="tl-item"><div class="tl-year">2021</div><h4>COVID Relief</h4><p>Provided food kits, oxygen support, and vaccination camps to 5,000 families.</p></div>
+          <div class="tl-item"><div class="tl-year">2024</div><h4>20 Years of Change</h4><p>Celebrated 20 years with 24,000+ lives impacted across 120+ villages.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════ PROGRAMS PAGE ════════════ -->
+<div id="page-programs" class="page" style="padding-top:80px">
+  <div class="container" style="padding-top:48px">
+    <div class="text-center fade-in" style="margin-bottom:56px">
+      <div class="section-label">Our Work</div>
+      <h1 class="section-title">Programs That Transform</h1>
+      <p class="section-sub">Five focused program areas, each designed to create lasting, measurable change in people's lives.</p>
+    </div>
+
+    <!-- Education -->
+    <div class="grid-2" style="align-items:center;gap:60px;margin-bottom:80px">
+      <div style="background:linear-gradient(135deg,#dbeafe,#bfdbfe);border-radius:var(--radius-lg);height:340px;display:flex;align-items:center;justify-content:center;font-size:100px" class="fade-in">📚</div>
+      <div class="fade-in">
+        <span class="tag">Program 01</span>
+        <h2 class="section-title" style="margin-top:12px">Education</h2>
+        <p style="color:var(--mid-gray);line-height:1.8;margin-bottom:24px">Our Shiksha Daan program provides comprehensive educational support — from scholarships and free books to digital learning labs and after-school tutoring centers. We run 12 learning centers and have supported 8,400+ students.</p>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px">
+          <li style="display:flex;gap:10px;align-items:center"><i class="fas fa-check-circle" style="color:var(--emerald)"></i> <span style="font-size:15px">Scholarships for Class 1 to graduation</span></li>
+          <li style="display:flex;gap:10px;align-items:center"><i class="fas fa-check-circle" style="color:var(--emerald)"></i> <span style="font-size:15px">12 digital learning labs in rural schools</span></li>
+          <li style="display:flex;gap:10px;align-items:center"><i class="fas fa-check-circle" style="color:var(--emerald)"></i> <span style="font-size:15px">Remedial coaching for board exam students</span></li>
+          <li style="display:flex;gap:10px;align-items:center"><i class="fas fa-check-circle" style="color:var(--emerald)"></i> <span style="font-size:15px">Midday meal support for 2,400 children</span></li>
+        </ul>
+        <div style="display:flex;gap:24px">
+          <div><div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:var(--emerald)">8,400+</div><div style="font-size:13px;color:var(--mid-gray)">Students</div></div>
+          <div><div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:var(--gold)">92%</div><div style="font-size:13px;color:var(--mid-gray)">Pass Rate</div></div>
+          <div><div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:#8b5cf6">80</div><div style="font-size:13px;color:var(--mid-gray)">Villages</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Healthcare -->
+    <div class="grid-2" style="align-items:center;gap:60px;margin-bottom:80px">
+      <div class="fade-in">
+        <span class="tag" style="background:rgba(22,163,74,.1);color:#16a34a">Program 02</span>
+        <h2 class="section-title" style="margin-top:12px">Healthcare</h2>
+        <p style="color:var(--mid-gray);line-height:1.8;margin-bottom:24px">Arogya Seva deploys mobile health units, runs monthly free medical camps, and operates a telemedicine helpline — bringing specialist consultations to areas with no doctors.</p>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px">
+          <li style="display:flex;gap:10px;align-items:center"><i class="fas fa-check-circle" style="color:#16a34a"></i> <span style="font-size:15px">4 mobile health units, 36 camps annually</span></li>
+          <li style="display:flex;gap:10px;align-items:center"><i class="fas fa-check-circle" style="color:#16a34a"></i> <span style="font-size:15px">Free medicines and diagnostic tests</span></li>
+          <li style="display:flex;gap:10px;align-items:center"><i class="fas fa-check-circle" style="color:#16a34a"></i> <span style="font-size:15px">Maternal and child nutrition programs</span></li>
+          <li style="display:flex;gap:10px;align-items:center"><i class="fas fa-check-circle" style="color:#16a34a"></i> <span style="font-size:15px">Mental health awareness campaigns</span></li>
+        </ul>
+        <div style="display:flex;gap:24px">
+          <div><div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:var(--emerald)">15,200</div><div style="font-size:13px;color:var(--mid-gray)">Patients</div></div>
+          <div><div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:var(--gold)">36</div><div style="font-size:13px;color:var(--mid-gray)">Camps/Year</div></div>
+        </div>
+      </div>
+      <div style="background:linear-gradient(135deg,#dcfce7,#a7f3d0);border-radius:var(--radius-lg);height:340px;display:flex;align-items:center;justify-content:center;font-size:100px" class="fade-in">🏥</div>
+    </div>
+
+    <!-- Women Empowerment -->
+    <div class="grid-2" style="align-items:center;gap:60px;margin-bottom:80px">
+      <div style="background:linear-gradient(135deg,#fce7f3,#fbcfe8);border-radius:var(--radius-lg);height:340px;display:flex;align-items:center;justify-content:center;font-size:100px" class="fade-in">👩</div>
+      <div class="fade-in">
+        <span class="tag" style="background:rgba(236,72,153,.1);color:#ec4899">Program 03</span>
+        <h2 class="section-title" style="margin-top:12px">Women Empowerment</h2>
+        <p style="color:var(--mid-gray);line-height:1.8;margin-bottom:24px">Naari Shakti provides vocational training, microfinance access, and legal awareness to women in rural communities — creating economic independence and social dignity.</p>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px">
+          <li style="display:flex;gap:10px;align-items:center"><i class="fas fa-check-circle" style="color:#ec4899"></i> <span style="font-size:15px">Tailoring, handicraft, and digital skill training</span></li>
+          <li style="display:flex;gap:10px;align-items:center"><i class="fas fa-check-circle" style="color:#ec4899"></i> <span style="font-size:15px">Microfinance SHG groups with ₹2.4Cr disbursed</span></li>
+          <li style="display:flex;gap:10px;align-items:center"><i class="fas fa-check-circle" style="color:#ec4899"></i> <span style="font-size:15px">Legal awareness and rights education</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Environment -->
+    <div style="background:var(--cream);border-radius:var(--radius-lg);padding:48px;margin-bottom:48px" class="fade-in">
+      <div class="grid-2" style="gap:48px;align-items:center">
+        <div>
+          <span class="tag" style="background:rgba(5,150,105,.1);color:#059669">Program 04</span>
+          <h2 class="section-title" style="margin-top:12px">Environment</h2>
+          <p style="color:var(--mid-gray);line-height:1.8">Hara Bharat initiative focuses on tree plantation, organic farming, water conservation, and solar energy adoption in rural communities. Over 50,000 trees planted since 2018.</p>
+        </div>
+        <div style="text-align:center;font-size:80px">🌿</div>
+      </div>
+    </div>
+
+    <!-- Child Welfare -->
+    <div style="background:linear-gradient(135deg,#1a6b4a,#0f4a33);border-radius:var(--radius-lg);padding:48px;color:#fff;margin-bottom:48px" class="fade-in">
+      <div class="grid-2" style="gap:48px;align-items:center">
+        <div style="text-align:center;font-size:80px">👶</div>
+        <div>
+          <span style="background:rgba(232,160,32,.2);color:var(--gold-light);padding:4px 12px;border-radius:50px;font-size:12px;font-weight:700">Program 05</span>
+          <h2 style="font-family:'Playfair Display',serif;font-size:32px;color:#fff;margin:12px 0">Child Welfare</h2>
+          <p style="color:rgba(255,255,255,.8);line-height:1.8">Bal Suraksha program addresses child nutrition, early childhood development, protection from child labor, and street children rehabilitation in urban slums and rural areas.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════ GALLERY PAGE ════════════ -->
+<div id="page-gallery" class="page" style="padding-top:80px">
+  <div class="container" style="padding-top:48px">
+    <div class="text-center fade-in" style="margin-bottom:48px">
+      <div class="section-label">Gallery</div>
+      <h1 class="section-title">Moments of Impact</h1>
+      <p class="section-sub">A glimpse into our work, events, and the lives we touch.</p>
+    </div>
+    <div class="gallery-tabs">
+      <button class="g-tab active" onclick="filterGallery('all',this)">All</button>
+      <button class="g-tab" onclick="filterGallery('photos',this)">📷 Photos</button>
+      <button class="g-tab" onclick="filterGallery('events',this)">🎉 Events</button>
+      <button class="g-tab" onclick="filterGallery('videos',this)">▶️ Videos</button>
+    </div>
+    <div class="gallery-grid" id="gallery-grid">
+      <div class="g-item" data-cat="photos" style="background:linear-gradient(135deg,#dbeafe,#93c5fd)">📚<div class="overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="g-item" data-cat="events" style="background:linear-gradient(135deg,#dcfce7,#86efac)">🎉<div class="overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="g-item" data-cat="photos" style="background:linear-gradient(135deg,#fce7f3,#f9a8d4)">👩<div class="overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="g-item" data-cat="videos" style="background:linear-gradient(135deg,#fff7ed,#fed7aa)">▶️<div class="overlay"><i class="fas fa-play"></i></div></div>
+      <div class="g-item" data-cat="events" style="background:linear-gradient(135deg,#f0fdf4,#bbf7d0)">🌱<div class="overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="g-item" data-cat="photos" style="background:linear-gradient(135deg,#eff6ff,#bfdbfe)">🏥<div class="overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="g-item" data-cat="videos" style="background:linear-gradient(135deg,#fefce8,#fde68a)">▶️<div class="overlay"><i class="fas fa-play"></i></div></div>
+      <div class="g-item" data-cat="photos" style="background:linear-gradient(135deg,#fdf4ff,#f5d0fe)">🌳<div class="overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="g-item" data-cat="events" style="background:linear-gradient(135deg,#f0fdf4,#a7f3d0)">🤝<div class="overlay"><i class="fas fa-expand"></i></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════ DONATE PAGE ════════════ -->
+<div id="page-donate" class="page" style="padding-top:80px">
+  <div class="donate-section" style="padding:60px 0">
+    <div class="container">
+      <div class="text-center fade-in" style="margin-bottom:56px">
+        <div class="section-label">Support Our Cause</div>
+        <h1 class="section-title">Your Generosity Changes Lives</h1>
+        <p class="section-sub">Choose how you want to give. Every rupee reaches those who need it most — 94% fund utilization, fully transparent.</p>
+      </div>
+
+      <div class="grid-2" style="gap:40px;align-items:start">
+        <!-- Donation Form -->
+        <div class="donate-card fade-in">
+          <h3 style="font-family:'Playfair Display',serif;font-size:22px;margin-bottom:4px">Make a Donation</h3>
+          <p style="color:var(--mid-gray);font-size:14px;margin-bottom:24px">Select or enter your donation amount</p>
+          <div class="amount-grid" id="amount-grid">
+            <div class="amount-btn" onclick="selectAmount(500,this)">₹500</div>
+            <div class="amount-btn active" onclick="selectAmount(1000,this)">₹1,000</div>
+            <div class="amount-btn" onclick="selectAmount(2000,this)">₹2,000</div>
+            <div class="amount-btn" onclick="selectAmount(5000,this)">₹5,000</div>
+            <div class="amount-btn" onclick="selectAmount(10000,this)">₹10,000</div>
+            <div class="amount-btn" onclick="selectAmount(25000,this)">₹25,000</div>
+          </div>
+          <input type="number" class="custom-amount" id="custom-amount" placeholder="Or enter custom amount (₹)" oninput="customAmount(this)">
+          <div style="margin:20px 0">
+            <label style="font-size:14px;font-weight:600;margin-bottom:8px;display:block">Donate for</label>
+            <select class="form-control" style="width:100%">
+              <option>Education – Shiksha Daan</option>
+              <option>Healthcare – Arogya Seva</option>
+              <option>Women Empowerment – Naari Shakti</option>
+              <option>Environment – Hara Bharat</option>
+              <option>Child Welfare – Bal Suraksha</option>
+              <option>General Fund (Maximum Impact)</option>
+            </select>
+          </div>
+          <div class="form-row" style="margin-bottom:20px">
+            <div class="form-group"><label>Full Name</label><input class="form-control" placeholder="Your name"></div>
+            <div class="form-group"><label>Mobile</label><input class="form-control" placeholder="+91 XXXXX XXXXX"></div>
+          </div>
+          <div class="form-group"><label>Email (for 80G certificate)</label><input class="form-control" placeholder="your@email.com"></div>
+          <div class="upi-box">
+            <div style="font-weight:700;margin-bottom:8px">Scan & Pay via UPI</div>
+            <div class="upi-qr">📱</div>
+            <div class="upi-id">asha@upi</div>
+            <p style="font-size:12px;color:var(--mid-gray);margin-top:8px">Scan from any UPI app — GPay, PhonePe, Paytm, BHIM</p>
+          </div>
+          <button class="btn btn-gold" style="width:100%;justify-content:center;padding:16px;font-size:16px" onclick="processDonation()"><i class="fas fa-lock"></i> Donate Securely via Razorpay</button>
+          <p style="text-align:center;font-size:12px;color:var(--mid-gray);margin-top:12px"><i class="fas fa-shield-alt"></i> 256-bit SSL secured · 80G Tax exemption eligible · FCRA compliant</p>
+        </div>
+
+        <!-- Campaigns + Why Donate -->
+        <div class="fade-in" style="transition-delay:.2s">
+          <h3 style="font-family:'Playfair Display',serif;font-size:22px;margin-bottom:24px">Active Campaigns</h3>
+          <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:40px">
+            <div class="campaign-card">
+              <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:10px">
+                <div><div style="font-weight:700">Monsoon School Kits</div><div style="font-size:13px;color:var(--mid-gray)">Backpacks, books & stationery for 500 kids</div></div>
+                <span class="tag">Active</span>
+              </div>
+              <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px"><span>₹3.8L raised</span><span style="color:var(--emerald);font-weight:700">76%</span></div>
+              <div class="progress-bar"><div class="progress-fill" style="width:76%"></div></div>
+              <div style="font-size:12px;color:var(--mid-gray);margin-top:4px">Goal: ₹5L · 14 days left</div>
+            </div>
+            <div class="campaign-card">
+              <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:10px">
+                <div><div style="font-weight:700">Mobile Health Camp – Barwani</div><div style="font-size:13px;color:var(--mid-gray)">Medical camp for 3 remote villages</div></div>
+                <span class="tag" style="background:rgba(234,88,12,.1);color:#ea580c">Urgent</span>
+              </div>
+              <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px"><span>₹88K raised</span><span style="color:var(--gold);font-weight:700">44%</span></div>
+              <div class="progress-bar"><div class="progress-fill" style="width:44%;background:linear-gradient(90deg,var(--gold),var(--gold-light))"></div></div>
+              <div style="font-size:12px;color:var(--mid-gray);margin-top:4px">Goal: ₹2L · 6 days left</div>
+            </div>
+          </div>
+
+          <div style="background:var(--cream);border-radius:var(--radius);padding:28px">
+            <h4 style="font-weight:700;margin-bottom:16px">Your ₹1,000 Can...</h4>
+            <div style="display:flex;flex-direction:column;gap:12px">
+              <div style="display:flex;gap:12px;align-items:center"><div style="width:36px;height:36px;background:rgba(26,107,74,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px">📚</div><span style="font-size:14px">Provide books & stationery for 1 child for a year</span></div>
+              <div style="display:flex;gap:12px;align-items:center"><div style="width:36px;height:36px;background:rgba(232,160,32,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px">💊</div><span style="font-size:14px">Fund medicines for 5 patients at a health camp</span></div>
+              <div style="display:flex;gap:12px;align-items:center"><div style="width:36px;height:36px;background:rgba(5,150,105,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px">🌳</div><span style="font-size:14px">Plant and nurture 10 saplings for 1 year</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════ VOLUNTEER PAGE ════════════ -->
+<div id="page-volunteer" class="page" style="padding-top:80px">
+  <div class="container" style="padding-top:48px">
+    <div class="volunteer-hero fade-in">
+      <div style="font-size:48px;margin-bottom:16px">🤝</div>
+      <h2>Be the Change You Want to See</h2>
+      <p style="color:rgba(255,255,255,.8);font-size:16px;max-width:480px;margin:0 auto">Join 1,240+ volunteers who are giving their time, skills, and passion to create a better world.</p>
+    </div>
+
+    <div class="grid-2" style="gap:48px;align-items:start">
+      <div class="fade-in">
+        <div class="card" style="padding:36px">
+          <h3 style="font-family:'Playfair Display',serif;font-size:22px;margin-bottom:24px">Volunteer Registration</h3>
+          <div class="form-row">
+            <div class="form-group"><label>First Name</label><input class="form-control" placeholder="Rahul"></div>
+            <div class="form-group"><label>Last Name</label><input class="form-control" placeholder="Sharma"></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Email</label><input class="form-control" type="email" placeholder="rahul@email.com"></div>
+            <div class="form-group"><label>Phone</label><input class="form-control" placeholder="+91 XXXXX XXXXX"></div>
+          </div>
+          <div class="form-group"><label>City / District</label><input class="form-control" placeholder="Khandwa, Madhya Pradesh"></div>
+
+          <div class="form-group">
+            <label>Your Skills (select all that apply)</label>
+            <div class="skills-grid">
+              <div class="skill-chip" onclick="toggleSkill(this)">Teaching</div>
+              <div class="skill-chip" onclick="toggleSkill(this)">Healthcare</div>
+              <div class="skill-chip" onclick="toggleSkill(this)">Design</div>
+              <div class="skill-chip" onclick="toggleSkill(this)">Photography</div>
+              <div class="skill-chip" onclick="toggleSkill(this)">Software Dev</div>
+              <div class="skill-chip" onclick="toggleSkill(this)">Fundraising</div>
+              <div class="skill-chip" onclick="toggleSkill(this)">Event Mgmt</div>
+              <div class="skill-chip" onclick="toggleSkill(this)">Legal</div>
+              <div class="skill-chip" onclick="toggleSkill(this)">Accounting</div>
+              <div class="skill-chip" onclick="toggleSkill(this)">Social Media</div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Availability</label>
+            <select class="form-control">
+              <option>Weekends only</option>
+              <option>Weekdays only</option>
+              <option>Full-time (1 month+)</option>
+              <option>Remote / Online only</option>
+              <option>Flexible</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Why do you want to volunteer?</label>
+            <textarea class="form-control" rows="3" placeholder="Tell us about your motivation..."></textarea>
+          </div>
+
+          <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="submitVolunteer()"><i class="fas fa-paper-plane"></i> Submit Application</button>
+        </div>
+      </div>
+
+      <div class="fade-in" style="transition-delay:.2s">
+        <h3 style="font-family:'Playfair Display',serif;font-size:24px;margin-bottom:24px">What You'll Get</h3>
+        <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:40px">
+          <div style="display:flex;gap:16px;align-items:flex-start;background:#fff;padding:20px;border-radius:var(--radius);box-shadow:var(--shadow-sm)">
+            <div style="width:44px;height:44px;min-width:44px;background:rgba(26,107,74,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px">🏅</div>
+            <div><h4 style="margin-bottom:4px">Certificate of Service</h4><p style="font-size:13px;color:var(--mid-gray)">Recognized volunteering certificate from our registered NGO</p></div>
+          </div>
+          <div style="display:flex;gap:16px;align-items:flex-start;background:#fff;padding:20px;border-radius:var(--radius);box-shadow:var(--shadow-sm)">
+            <div style="width:44px;height:44px;min-width:44px;background:rgba(232,160,32,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px">🤝</div>
+            <div><h4 style="margin-bottom:4px">Network & Community</h4><p style="font-size:13px;color:var(--mid-gray)">Connect with changemakers, professionals, and fellow volunteers</p></div>
+          </div>
+          <div style="display:flex;gap:16px;align-items:flex-start;background:#fff;padding:20px;border-radius:var(--radius);box-shadow:var(--shadow-sm)">
+            <div style="width:44px;height:44px;min-width:44px;background:rgba(139,92,246,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px">📈</div>
+            <div><h4 style="margin-bottom:4px">Skill Development</h4><p style="font-size:13px;color:var(--mid-gray)">Real-world experience in project management, outreach & leadership</p></div>
+          </div>
+        </div>
+
+        <div style="background:linear-gradient(135deg,var(--emerald),var(--emerald-light));border-radius:var(--radius-lg);padding:32px;color:#fff;text-align:center">
+          <div style="font-size:40px;margin-bottom:12px">1,240+</div>
+          <div style="font-weight:700;font-size:18px;margin-bottom:8px">Active Volunteers</div>
+          <p style="opacity:.8;font-size:14px">Across 120 villages in Madhya Pradesh</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════ CONTACT PAGE ════════════ -->
+<div id="page-contact" class="page" style="padding-top:80px">
+  <div class="container" style="padding-top:48px">
+    <div class="text-center fade-in" style="margin-bottom:56px">
+      <div class="section-label">Contact</div>
+      <h1 class="section-title">Let's Start a Conversation</h1>
+      <p class="section-sub">We'd love to hear from you. Reach out for partnerships, queries, or just to say hello.</p>
+    </div>
+
+    <div class="grid-2" style="gap:40px;align-items:start">
+      <div class="contact-info-card fade-in">
+        <h3>Get In Touch</h3>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="info-text"><h4>Address</h4><p>Asha Foundation, 42 Gandhi Nagar, Khandwa, Madhya Pradesh – 450001</p></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-phone"></i></div>
+          <div class="info-text"><h4>Phone</h4><p>+91 98765 43210</p></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-envelope"></i></div>
+          <div class="info-text"><h4>Email</h4><p>info@ashafoundation.org</p></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-clock"></i></div>
+          <div class="info-text"><h4>Office Hours</h4><p>Mon–Sat: 9:00 AM – 6:00 PM</p></div>
+        </div>
+        <div class="map-placeholder">🗺️</div>
+      </div>
+
+      <div class="card" style="padding:40px" class="fade-in">
+        <h3 style="font-family:'Playfair Display',serif;font-size:22px;margin-bottom:24px">Send Us a Message</h3>
+        <div class="form-row">
+          <div class="form-group"><label>Your Name</label><input class="form-control" placeholder="Full name"></div>
+          <div class="form-group"><label>Email</label><input class="form-control" type="email" placeholder="your@email.com"></div>
+        </div>
+        <div class="form-group"><label>Phone (optional)</label><input class="form-control" placeholder="+91 XXXXX XXXXX"></div>
+        <div class="form-group">
+          <label>Subject</label>
+          <select class="form-control">
+            <option>General Inquiry</option>
+            <option>Donation Query</option>
+            <option>Partnership / CSR</option>
+            <option>Volunteer Application</option>
+            <option>Media / Press</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Message</label><textarea class="form-control" rows="5" placeholder="Write your message here..."></textarea></div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="submitContact()"><i class="fas fa-paper-plane"></i> Send Message</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════ FOOTER ════════════ -->
+<footer id="main-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><div class="logo-icon" style="width:36px;height:36px;font-size:16px"><i class="fas fa-seedling"></i></div><div class="logo-text" style="font-size:18px;color:#fff">Asha <span>Foundation</span></div></div>
+        <p>Transforming lives across rural India since 2004 through education, healthcare, women empowerment, and environmental sustainability.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a onclick="showPage('home')">Home</a></li>
+          <li><a onclick="showPage('about')">About Us</a></li>
+          <li><a onclick="showPage('programs')">Our Programs</a></li>
+          <li><a onclick="showPage('gallery')">Gallery</a></li>
+          <li><a onclick="showPage('donate')">Donate</a></li>
+          <li><a onclick="showPage('volunteer')">Volunteer</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul>
+          <li><a onclick="showPage('programs')">Shiksha Daan</a></li>
+          <li><a onclick="showPage('programs')">Arogya Seva</a></li>
+          <li><a onclick="showPage('programs')">Naari Shakti</a></li>
+          <li><a onclick="showPage('programs')">Hara Bharat</a></li>
+          <li><a onclick="showPage('programs')">Bal Suraksha</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a>Annual Reports</a></li>
+          <li><a>80G Certificate</a></li>
+          <li><a>FCRA Registration</a></li>
+          <li><a>Privacy Policy</a></li>
+          <li><a>Terms of Use</a></li>
+          <li><a onclick="showAdminLogin()">Admin Panel</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Asha Foundation. All rights reserved. Reg. No: MP/2004/0042 | FCRA: 147000042</p>
+      <p>Made with ❤️ for a better India</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ════════════ AUTH MODAL ════════════ -->
+<div class="modal-overlay" id="auth-modal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeAuth()"><i class="fas fa-times"></i></button>
+    <h2>Welcome Back</h2>
+    <p class="sub">Sign in to your Asha Foundation account</p>
+    <div class="modal-tabs">
+      <button class="modal-tab active" onclick="switchAuthTab('login',this)">Login</button>
+      <button class="modal-tab" onclick="switchAuthTab('register',this)">Register</button>
+    </div>
+
+    <!-- Login -->
+    <div id="auth-login">
+      <div class="form-group"><label>Email</label><input class="form-control" id="login-email" placeholder="your@email.com" value="admin@asha.org"></div>
+      <div class="form-group"><label>Password</label><input class="form-control" id="login-pass" type="password" placeholder="Your password" value="admin123"></div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px" onclick="doLogin()">Sign In <i class="fas fa-arrow-right"></i></button>
+      <div class="divider">or</div>
+      <button class="btn btn-secondary" style="width:100%;justify-content:center"><i class="fab fa-google"></i> Continue with Google</button>
+      <p style="text-align:center;font-size:13px;color:var(--mid-gray);margin-top:16px">Admin: admin@asha.org / admin123</p>
+    </div>
+
+    <!-- Register -->
+    <div id="auth-register" class="hidden">
+      <div class="form-row">
+        <div class="form-group"><label>First Name</label><input class="form-control" placeholder="First"></div>
+        <div class="form-group"><label>Last Name</label><input class="form-control" placeholder="Last"></div>
+      </div>
+      <div class="form-group"><label>Email</label><input class="form-control" placeholder="your@email.com"></div>
+      <div class="form-group"><label>Password</label><input class="form-control" type="password" placeholder="Create a strong password"></div>
+      <div class="form-group">
+        <label>I want to</label>
+        <select class="form-control"><option>Donate</option><option>Volunteer</option><option>Stay Updated</option></select>
+      </div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px" onclick="showToast('Account created! Welcome to Asha Foundation.','success');closeAuth()">Create Account <i class="fas fa-arrow-right"></i></button>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════ ADMIN PANEL ════════════ -->
+<div id="admin-panel">
+  <div class="admin-sidebar">
+    <div class="admin-logo">
+      <div class="logo"><div class="logo-icon" style="width:36px;height:36px;font-size:16px"><i class="fas fa-seedling"></i></div><div class="logo-text" style="font-size:16px;color:#fff">Admin Panel</div></div>
+    </div>
+    <nav class="admin-nav">
+      <a class="admin-nav-item active" onclick="switchAdmin('dashboard',this)"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+      <a class="admin-nav-item" onclick="switchAdmin('donations',this)"><i class="fas fa-heart"></i> Donations</a>
+      <a class="admin-nav-item" onclick="switchAdmin('volunteers',this)"><i class="fas fa-users"></i> Volunteers</a>
+      <a class="admin-nav-item" onclick="switchAdmin('programs',this)"><i class="fas fa-sitemap"></i> Programs</a>
+      <a class="admin-nav-item" onclick="switchAdmin('content',this)"><i class="fas fa-edit"></i> Edit Content</a>
+      <a class="admin-nav-item" onclick="switchAdmin('gallery-admin',this)"><i class="fas fa-images"></i> Gallery</a>
+      <a class="admin-nav-item" onclick="switchAdmin('settings',this)"><i class="fas fa-cog"></i> Settings</a>
+      <a class="admin-nav-item" onclick="exitAdmin()" style="margin-top:auto;border-top:1px solid rgba(255,255,255,.1)"><i class="fas fa-sign-out-alt"></i> Exit Admin</a>
+    </nav>
+  </div>
+
+  <div class="admin-content">
+    <div class="admin-topbar">
+      <h1 id="admin-page-title">Dashboard</h1>
+      <div class="admin-user">
+        <div class="admin-avatar">A</div>
+        <div><div style="font-weight:700;font-size:14px">Admin User</div><div style="font-size:12px;color:var(--mid-gray)">admin@asha.org</div></div>
+      </div>
+    </div>
+    <div class="admin-body">
+
+      <!-- DASHBOARD -->
+      <div class="admin-section active" id="admin-dashboard">
+        <div class="stat-cards">
+          <div class="stat-card"><div class="num">₹4.2L</div><div class="lbl">Total Donations</div><div class="change">↑ 18% this month</div></div>
+          <div class="stat-card gold"><div class="num">1,240</div><div class="lbl">Active Volunteers</div><div class="change">↑ 32 new this month</div></div>
+          <div class="stat-card blue"><div class="num">24,000+</div><div class="lbl">Lives Impacted</div><div class="change">↑ 800 this quarter</div></div>
+          <div class="stat-card red"><div class="num">5</div><div class="lbl">Active Programs</div><div class="change">All running smoothly</div></div>
+        </div>
+        <div class="admin-table">
+          <div style="padding:16px 20px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center"><h3 style="font-size:16px;font-weight:700">Recent Donations</h3><span style="font-size:13px;color:var(--mid-gray)">Last 30 days</span></div>
+          <table>
+            <tr><th>Donor</th><th>Amount</th><th>Program</th><th>Date</th><th>Status</th></tr>
+            <tr><td>Priya Agarwal</td><td style="font-weight:700;color:var(--emerald)">₹5,000</td><td>Education</td><td>Jun 10, 2026</td><td><span class="badge badge-green">Completed</span></td></tr>
+            <tr><td>Ramesh Joshi</td><td style="font-weight:700;color:var(--emerald)">₹2,000</td><td>Healthcare</td><td>Jun 09, 2026</td><td><span class="badge badge-green">Completed</span></td></tr>
+            <tr><td>Sunita Patel</td><td style="font-weight:700;color:var(--emerald)">₹10,000</td><td>General Fund</td><td>Jun 08, 2026</td><td><span class="badge badge-green">Completed</span></td></tr>
+            <tr><td>Vikram Singh</td><td style="font-weight:700;color:var(--gold)">₹1,500</td><td>Women Empowerment</td><td>Jun 07, 2026</td><td><span class="badge badge-orange">Pending 80G</span></td></tr>
+            <tr><td>Ananya Sharma</td><td style="font-weight:700;color:var(--emerald)">₹25,000</td><td>Child Welfare</td><td>Jun 05, 2026</td><td><span class="badge badge-green">Completed</span></td></tr>
+          </table>
+        </div>
+      </div>
+
+      <!-- DONATIONS ADMIN -->
+      <div class="admin-section" id="admin-donations">
+        <div class="admin-form-card">
+          <h3>Donation Management</h3>
+          <div style="display:flex;gap:12px;margin-bottom:20px;flex-wrap:wrap">
+            <input class="form-control" style="max-width:240px" placeholder="Search donor...">
+            <select class="form-control" style="max-width:160px"><option>All Programs</option><option>Education</option><option>Healthcare</option></select>
+            <button class="btn btn-primary btn-sm"><i class="fas fa-download"></i> Export CSV</button>
+          </div>
+          <div class="admin-table">
+            <table>
+              <tr><th>ID</th><th>Donor</th><th>Amount</th><th>Program</th><th>80G Sent</th><th>Actions</th></tr>
+              <tr><td>#D001</td><td>Priya Agarwal</td><td>₹5,000</td><td>Education</td><td><span class="badge badge-green">Sent</span></td><td><button class="btn btn-sm btn-secondary">View</button></td></tr>
+              <tr><td>#D002</td><td>Ramesh Joshi</td><td>₹2,000</td><td>Healthcare</td><td><span class="badge badge-green">Sent</span></td><td><button class="btn btn-sm btn-secondary">View</button></td></tr>
+              <tr><td>#D003</td><td>Vikram Singh</td><td>₹1,500</td><td>Women</td><td><span class="badge badge-orange">Pending</span></td><td><button class="btn btn-sm btn-primary" onclick="showToast('80G certificate sent!','success')">Send 80G</button></td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- VOLUNTEERS ADMIN -->
+      <div class="admin-section" id="admin-volunteers">
+        <div class="admin-form-card">
+          <h3>Volunteer Applications</h3>
+          <div class="admin-table">
+            <table>
+              <tr><th>Name</th><th>Skills</th><th>City</th><th>Availability</th><th>Status</th><th>Actions</th></tr>
+              <tr><td>Akash Verma</td><td>Teaching, Design</td><td>Khandwa</td><td>Weekends</td><td><span class="badge badge-orange">Pending</span></td><td><div style="display:flex;gap:6px"><button class="btn btn-sm btn-primary" onclick="showToast('Volunteer approved!','success')">Approve</button><button class="btn btn-sm btn-danger" onclick="showToast('Application rejected.','error')">Reject</button></div></td></tr>
+              <tr><td>Meena Gupta</td><td>Healthcare</td><td>Indore</td><td>Full-time</td><td><span class="badge badge-green">Active</span></td><td><button class="btn btn-sm btn-secondary">View</button></td></tr>
+              <tr><td>Sanjay Rao</td><td>Photography</td><td>Bhopal</td><td>Remote</td><td><span class="badge badge-blue">Reviewed</span></td><td><button class="btn btn-sm btn-secondary">View</button></td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROGRAMS ADMIN -->
+      <div class="admin-section" id="admin-programs">
+        <div class="admin-form-card">
+          <h3>Manage Programs</h3>
+          <div class="admin-table">
+            <table>
+              <tr><th>Program</th><th>Beneficiaries</th><th>Budget Used</th><th>Status</th><th>Actions</th></tr>
+              <tr><td>Shiksha Daan</td><td>8,400</td><td>78%</td><td><span class="badge badge-green">Active</span></td><td><button class="btn btn-sm btn-secondary">Edit</button></td></tr>
+              <tr><td>Arogya Seva</td><td>15,200</td><td>65%</td><td><span class="badge badge-green">Active</span></td><td><button class="btn btn-sm btn-secondary">Edit</button></td></tr>
+              <tr><td>Naari Shakti</td><td>3,600</td><td>82%</td><td><span class="badge badge-green">Active</span></td><td><button class="btn btn-sm btn-secondary">Edit</button></td></tr>
+              <tr><td>Hara Bharat</td><td>50,000 trees</td><td>45%</td><td><span class="badge badge-green">Active</span></td><td><button class="btn btn-sm btn-secondary">Edit</button></td></tr>
+              <tr><td>Bal Suraksha</td><td>1,200</td><td>70%</td><td><span class="badge badge-green">Active</span></td><td><button class="btn btn-sm btn-secondary">Edit</button></td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONTENT EDITOR -->
+      <div class="admin-section" id="admin-content">
+        <div class="admin-form-card">
+          <h3>Edit Website Content</h3>
+          <div class="form-group"><label>NGO Name</label><input class="form-control" value="Asha Foundation"></div>
+          <div class="form-group"><label>Hero Headline</label><input class="form-control" value="Turning Hope Into Lasting Change"></div>
+          <div class="form-group"><label>Hero Subtext</label><textarea class="form-control" rows="2">Asha Foundation has been transforming lives across rural India since 2004 — through education, healthcare, women empowerment, and sustainable community development.</textarea></div>
+          <div class="form-row">
+            <div class="form-group"><label>Total Beneficiaries</label><input class="form-control" value="24,000+"></div>
+            <div class="form-group"><label>Villages</label><input class="form-control" value="120+"></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Phone Number</label><input class="form-control" value="+91 98765 43210"></div>
+            <div class="form-group"><label>Email</label><input class="form-control" value="info@ashafoundation.org"></div>
+          </div>
+          <div class="form-group"><label>Address</label><textarea class="form-control" rows="2">42 Gandhi Nagar, Khandwa, Madhya Pradesh – 450001</textarea></div>
+          <div class="form-group"><label>UPI ID</label><input class="form-control" value="asha@upi"></div>
+          <div class="admin-btns">
+            <button class="btn btn-primary" onclick="showToast('Content saved successfully!','success')"><i class="fas fa-save"></i> Save Changes</button>
+            <button class="btn btn-secondary">Reset to Default</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- GALLERY ADMIN -->
+      <div class="admin-section" id="admin-gallery-admin">
+        <div class="admin-form-card">
+          <h3>Manage Gallery</h3>
+          <div style="border:2px dashed var(--border);border-radius:var(--radius);padding:40px;text-align:center;margin-bottom:20px;cursor:pointer" onclick="showToast('File upload ready. Connect to server to enable.','success')">
+            <div style="font-size:40px;margin-bottom:12px">📁</div>
+            <p style="font-weight:600">Click to upload images/videos</p>
+            <p style="font-size:13px;color:var(--mid-gray)">Supports JPG, PNG, MP4 (max 50MB)</p>
+          </div>
+          <div class="gallery-grid" style="grid-template-columns:repeat(4,1fr)">
+            <div class="g-item" style="background:linear-gradient(135deg,#dbeafe,#93c5fd);aspect-ratio:1;font-size:32px;position:relative">📚<div class="overlay" style="font-size:18px"><i class="fas fa-trash" style="cursor:pointer" onclick="showToast('Image deleted.','error')"></i></div></div>
+            <div class="g-item" style="background:linear-gradient(135deg,#dcfce7,#86efac);aspect-ratio:1;font-size:32px">🎉<div class="overlay" style="font-size:18px"><i class="fas fa-trash"></i></div></div>
+            <div class="g-item" style="background:linear-gradient(135deg,#fce7f3,#f9a8d4);aspect-ratio:1;font-size:32px">👩<div class="overlay" style="font-size:18px"><i class="fas fa-trash"></i></div></div>
+            <div class="g-item" style="background:linear-gradient(135deg,#fff7ed,#fed7aa);aspect-ratio:1;font-size:32px">🌱<div class="overlay" style="font-size:18px"><i class="fas fa-trash"></i></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SETTINGS -->
+      <div class="admin-section" id="admin-settings">
+        <div class="admin-form-card">
+          <h3>Account Settings</h3>
+          <div class="form-row">
+            <div class="form-group"><label>Admin Name</label><input class="form-control" value="Admin User"></div>
+            <div class="form-group"><label>Admin Email</label><input class="form-control" value="admin@asha.org"></div>
+          </div>
+          <div class="form-group"><label>New Password</label><input class="form-control" type="password" placeholder="Leave blank to keep current"></div>
+          <div class="form-group"><label>Razorpay Key (live)</label><input class="form-control" placeholder="rzp_live_xxxxxxxxxx"></div>
+          <div class="form-group"><label>SMTP Email (for 80G)</label><input class="form-control" placeholder="noreply@ashafoundation.org"></div>
+          <div style="display:flex;gap:12px;align-items:center;padding:16px;background:var(--cream);border-radius:var(--radius);margin-bottom:20px">
+            <input type="checkbox" id="email-notify" checked>
+            <label for="email-notify" style="font-size:14px;font-weight:600">Send email notification on new donation</label>
+          </div>
+          <button class="btn btn-primary" onclick="showToast('Settings saved!','success')"><i class="fas fa-save"></i> Save Settings</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- SCROLL TO TOP -->
+<button id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-arrow-up"></i></button>
+
+<!-- TOAST -->
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i> <span id="toast-msg"></span></div>
+
+
+</body>
+<script src="js/main.js"></script>
+</html>
